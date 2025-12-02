@@ -1,0 +1,73 @@
+{
+  "content_type": "instagram_social",
+  "examples": [
+    {
+      "type": "teaching_post_with_lead_magnet",
+      "engagement": "high",
+      "caption": "🔥A SUPER Simple (But Powerful) Lead Magnet🔥\n\nI almost hesitate to share this idea because it's so easy and you might dismiss it.\n\nPlease don't do that. Deal?\n\nThis simple lead magnet has helped us generate hundreds of thousands of leads... and you can copy this idea and create yours by the end of the week (maybe by the end of today!)\n\n🔥Comment \"GUIDE\" if you'd like to see an example of ours.\n\nHere is your blueprint:\n\n1️⃣ Research Your Market - Go to ChatGPT and ask it to give you 30 problems, challenges, frustrations or questions your market has about what you plan to teach.\n\n2️⃣ Answer Top 10-15 in a simple PDF\n\n3️⃣ Create a landing page and promote it\n\n💥PRO TIP: Keep it simple. Don't overthink this.\n\n💾 Save this\n🙌 Share with a friend\n✅ Follow @stumclaren\n\n#membershipsites #leadgeneration #onlinebusiness"
+    },
+    {
+      "type": "engagement_hook_post",
+      "engagement": "very_high",
+      "caption": "Did you catch the HUGE insight?\n\nNo words = WAY more potential viewers\n\n(because it eliminates the language barrier)\n\nSo what kinds of reels could you create that DON'T require talking?\n\nComment: SILENT\n\nI'll send you 10 silent reel ideas along with examples and a template for each 👍\n\n💾 Save this as a reminder\n🙌 Share this with another creator\n✅ Follow @stumclaren to grow your online business"
+    },
+    {
+      "type": "personal_family_post",
+      "engagement": "medium",
+      "caption": "14 years ago today my beautiful bride officially said \"I do\" 🤗\n-\nIt took 7 years of convincing but I remember @amydowmclaren walking down the isle and being completely overwhelmed with awe. It was a moment I will forever cherish because I knew it was the start of something truly special.\n-\nWhat I'm most grateful for is how we've both evolved. Neither of us really knew what we wanted in life. But we have always supported each other despite the uncertainty that comes with being entrepreneurs.\n-\nAlong the way, we ended up starting a family that I love so dearly, a charity that serves thousands of kids in Kenya, and businesses that give us the ability to be very present for the kids.\n-\nI love you @amydowmclaren and I look forward to forever more ❤️\n-\nHappy Anniversary my love."
+    },
+    {
+      "type": "parentpreneur_empathy_post",
+      "engagement": "medium",
+      "caption": "Nobody really prepares you for this…\n\nBuilding a business is hard.\nRaising kids is hard.\nDoing both at the same time? That's next level.\n\nThere's no \"perfect balance.\" Some days, you crush it in business but feel like you barely saw your kids. Other days, you're all in as a parent but your inbox is on fire.\n\nAnd yet—you're doing it. You're showing up. Figuring it out as you go. Finding ways to be present for the little moments and build something that gives them a better future.\n\nSo if no one's told you lately—you're doing an incredible job.\n\n❇️ Tag an entrepreneur parent who needs to hear this. We're in this together.\n\nP.S. I miss my wife @amydowmclaren … she is the glue of our family and when she's not home, things definitely tend to get a lot more interesting 🤪\n\n#Parentpreneur #parent"
+    },
+    {
+      "type": "short_observation",
+      "engagement": "low",
+      "caption": "Perspective is everything."
+    },
+    {
+      "type": "short_observation",
+      "engagement": "low",
+      "caption": "A good belly laugh is always good for the soul."
+    },
+    {
+      "type": "short_observation",
+      "engagement": "low",
+      "caption": "Character… it's everything in business, relationships and life."
+    },
+    {
+      "type": "funny_relatable",
+      "engagement": "medium",
+      "caption": "That moment when my wife was presenting online in a hotel room… and I thought I was out of frame before doing an \"army crawl\" to the bathroom. I guess not 🤦‍♂️😂.\n\nThanks @crazysexykris for not letting me off the hook 🤪\n\nAnyone else got a cringe worthy video online?\n\n#onlinebusiness #onlineentrepreneur #zoomfail #laughatyourself #onlinelife"
+    },
+    {
+      "type": "dad_brag",
+      "engagement": "medium",
+      "caption": "This is a \"Dad brag\" moment… but we are off to Halifax so that our son Sam can compete in the Canadian National Skipping Championship.\n\nIt's his first year doing competitive skipping (or jump rope 😉) and he has been loving it. He placed well at provincials to qualify (four 1st place finishes and three 2nd place finishes). But at the National Championships there will be many more teams and competitors.\n\nSo wish him (and his @jumpdancefitacademy team) luck and be sure to follow along on my IG stories!\n\n#halifax #canadianchampionship #competitiveskipping"
+    },
+    {
+      "type": "charity_impact",
+      "engagement": "medium",
+      "caption": "Just wrapped the most unforgettable trip.\n\nWe built our 16th school in Kenya with our charity @villageimpact\n\nWe danced with the kids. We cried with their families. And now, we're dancing in the airport, holding onto that joy as long as we can.\n\nWant to join @amydowmclaren and I next year?\n\nSend me a DM and I'll send you some details. It truly is the trip of a lifetime… giving at its best combined with an epic African safari 🙌"
+    }
+  ],
+  "patterns": {
+    "cta_stack": "💾 Save this as a reminder\n🙌 Share this with another creator\n✅ Follow @stumclaren to grow your online business",
+    "line_break_style": "Use single dash (-) on its own line for long personal posts",
+    "comment_hook_format": "Comment: [KEYWORD]\n\nI'll send you [specific deliverable] 👍",
+    "engagement_questions": [
+      "What are your thoughts?",
+      "Let me know in the comments.",
+      "Tag someone who needs this.",
+      "Anyone else relate?",
+      "What's one tip you'd add?"
+    ],
+    "emoji_usage": {
+      "attention": ["🔥", "➡️", "🚨", "📲"],
+      "emphasis": ["✅", "👇", "💥", "👍", "🤪"],
+      "cta": ["💾", "🙌", "✅"],
+      "personal": ["❤️", "🤗", "😂", "🙌"]
+    }
+  }
+}

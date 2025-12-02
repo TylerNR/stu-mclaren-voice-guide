@@ -1,0 +1,66 @@
+{
+  "content_type": "email_newsletter",
+  "examples": [
+    {
+      "type": "full_email_opening",
+      "subject": "Three words I NEVER use…",
+      "body": "They're the three words that always drive me nuts...\n\n\"The reality is…\"\n\nEvery time I hear them, I cringe.\n\nTo the point that I even went on a full-out rant on Instagram about it.\n\nBecause most of the time, when someone says those words, it's followed by a reason *not* to try.\n\nNow listen, I get it.\n\n\"Reality\" is safe.\n\nIt's got spreadsheets and projections and a pretty PowerPoint presentation to back up all the reasons why you shouldn't take a chance on yourself.\n\nBut if we ALL paid attention to \"reality\"...\n\nNothing that we have today would exist.\n\nBecause you know what \"reality\" says?\n\nIt says:\n\n…\"Most businesses fail in the first few years.\"\n…\"People probably won't pay for that.\"\n…\"Now's not a good time.\"\n\nThere is ALWAYS a new reason not to succeed.\n\nBut entrepreneurs? We don't think like that.\n\nActually, we CAN'T think like that.\n\nBecause the minute we let \"reality\" steer our ambitions... we've already lost.\n\nAlright, let's see what's new this week…"
+    },
+    {
+      "type": "full_email_opening",
+      "subject": "When integrity feels expensive…",
+      "body": "Let's be honest for a sec…\n\nDoing the right thing in business doesn't always feel like the smart thing, especially in the short term.\n\nI actually shared a quick note about this on Instagram the other day because it's something so many of us wrestle with, even if we don't talk about it.\n\nYou know what I'm talking about.\n\nMaybe it's saying no to a business deal that felt off, even though it promised a big payday.\n\nMaybe it's walking away from a partnership because the other party was using shady tactics.\n\nOr it's being transparent with your audience when something doesn't go to plan, even when you know it might cost you sales.\n\nIn those moments, it can feel like doing the right thing is hurting your business.\n\nAnd it might be…\n\nAt least for a little while.\n\nBut over time?\n\nIt's the thing that sets you apart.\n\nDoing the right thing is a long-term investment.\n\nAnd the people you actually want to serve can always tell the difference.\n\nAlrighty, let's see what's new this week…"
+    },
+    {
+      "type": "article_summary",
+      "title": "The Complete Guide to Creating Landing Pages for Memberships",
+      "body": "Let's talk landing pages… because yes, they can make or break your membership.\n\nThe team over at Membership.io just released a complete guide that shows you exactly how to create high-converting landing pages that get people to sign up. It's packed with simple strategies, real examples, and design tips that'll have you saying, \"Ohhhh… that's what mine was missing!\"\n\nSo if you've got a great membership but your page isn't pulling its weight, this article is a must-read.\n\nRead it now :)"
+    },
+    {
+      "type": "article_summary",
+      "title": "Amy Porterfield Shows You How to Plan Your Next 12 Months",
+      "body": "If you want next year to be your most profitable yet, don't wing it. Plan it.\n\nAmy Porterfield just released a new video walking through her exact six-step planning process… and it's the same one that helped her stop scrambling and start scaling with confidence. It's simple, repeatable, and gives you a clear picture of what's happening and when.\n\nYou'll learn how to map out your year, set revenue goals, and plan launches that *actually* align with your income targets. This one's gold.\n\nWatch it here!"
+    },
+    {
+      "type": "article_summary",
+      "title": "How I Escaped Burnout",
+      "body": "Ever been so burned out that you start questioning everything? That's exactly where I found myself a few years ago… drained, disillusioned, and wondering if I'd built a business that actually supported my life (or one that *ran* my life).\n\nSo, I made a HUGE shift.\n\nIn this article I wrote for Entrepreneur.com, I share how I transitioned from chasing endless launches to building my very own membership business!\n\nRead the article here."
+    },
+    {
+      "type": "subject_lines",
+      "examples": [
+        "Three words I NEVER use…",
+        "Can you tell which one is AI?",
+        "When integrity feels expensive…",
+        "Meta using YOUR content to train their AI?",
+        "Is AI really killing online businesses?",
+        "Drowning in content? This tool just threw me a lifeline…",
+        "Are you one tweak away from a total collapse?!",
+        "Easier isn't better. Here's what is →",
+        "5 things I DIDN'T do to grow my membership..."
+      ]
+    },
+    {
+      "type": "transition_to_content",
+      "examples": [
+        "Alrighty, let's see what's new this week…",
+        "Alright, let's see what's new this week…",
+        "Okay, let's see what's new this week…",
+        "Alright, let's dive into…"
+      ]
+    },
+    {
+      "type": "soft_ctas",
+      "examples": [
+        "Give it a read.",
+        "Give it a watch.",
+        "Check it out now!",
+        "Read it now :)",
+        "Watch it here!",
+        "This one's gold.",
+        "This is a must-read.",
+        "Check it out!"
+      ]
+    }
+  ]
+}

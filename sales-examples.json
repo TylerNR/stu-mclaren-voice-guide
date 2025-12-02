@@ -1,0 +1,73 @@
+{
+  "content_type": "sales_landing_pages",
+  "examples": [
+    {
+      "type": "lead_magnet_copy",
+      "resource": "Retention Guide",
+      "headlines": [
+        "Got A Leaky Bucket",
+        "Keep Members Happy And Paying For A LONG Time"
+      ],
+      "body": "Feeling like you're on a treadmill of neverending boom and bust to attract new members to keep your membership afloat? Like no matter what you do, you keep losing members as fast as you attract them?\n\nThe problem? You've got a leaky bucket.\n\nThe solution? Fix your retention!\n\nStop guessing at what works and what doesn't. Instead, patch that leaky bucket for good with these proven retention strategies!\n\n[FREE DOWNLOAD]"
+    },
+    {
+      "type": "lead_magnet_copy",
+      "resource": "101 Niches",
+      "headlines": [
+        "Who Will You Serve?",
+        "Nailing Your Niche Is The #1 Thing You MUST Do"
+      ],
+      "body": "Feeling stuck in your membership journey? Wondering what niche will 'click' - and earn you the BIG bucks?\n\nI get it. Narrowing down a niche isn't always easy, but it certainly is worth it.\n\nThat's why I put together this '101 Membership Niches' freebie to help you figure out yours so that you can turn those passions into predictable profits. Heck yeh!\n\n[DOWNLOAD NOW]"
+    },
+    {
+      "type": "lead_magnet_copy",
+      "resource": "Membership Calculator",
+      "headlines": [
+        "How Much Will Your Membership Make?",
+        "Skip The Number Crunching—Figure Out Your Membership's Potential Profits FAST"
+      ],
+      "body": "6 figure? 7 figure? Or how about 8 figure revenue membership site? Sounds great, right? That could be your membership business - and your membership's profit potential.\n\nWant to see for yourself? Try this!\n\n[TRY CALCULATOR]"
+    },
+    {
+      "type": "problem_agitation",
+      "topic": "Platform Dependency",
+      "copy": "You post on Instagram…\n\nYou've got a YouTube channel…\n\nMaybe even a few affiliate links sprinkled into your email list.\n\nFrom the outside, it *looks* like you've got a solid business.\n\nBut the truth?\n\nYou're spread out across a handful of borrowed platforms.\n\nThe Instagram algorithm adjusts… and suddenly, no one sees your content.\n\nYouTube slashes ad payouts… and your income drops overnight.\n\nYour top affiliate changes their terms… and your commissions disappear into thin air.\n\nNot exactly hard to picture, is it?\n\nBecause if your business depends on borrowed platforms, you're always one tweak away from trouble.\n\nBut there *is* a better way… one that puts *you* back in control."
+    },
+    {
+      "type": "webinar_promo",
+      "copy": "Want to see the 3 foolproof steps to creating a profitable membership… even from scratch?\n\nI'm hosting a live masterclass where I'll walk you through the hidden cost of 1-time sales (and how to fix it), how to identify a winning market, the no-stress launch that requires zero content upfront, and the simple shift that keeps customers paying month after month.\n\n[Register for free here!]"
+    },
+    {
+      "type": "video_series_promo",
+      "copy": "Reading about membership models is great. But at some point, you've got to actually build the thing.\n\nThat's why I created this free 6-part video series. It's everything you need to launch, grow, and scale a membership that lasts… no fluff, just the same strategies I've used (and taught to tens of thousands of others).\n\nWhether you're starting from scratch or want to take what you've already built to the next level, this will show you exactly how to do it.\n\n[Watch Part 1 now :)]"
+    }
+  ],
+  "patterns": {
+    "headline_formulas": [
+      "Problem-focused question: 'Got A Leaky Bucket?'",
+      "Benefit statement: 'Keep Members Happy And Paying For A LONG Time'",
+      "Number + outcome: 'How Much Will Your Membership Make?'",
+      "Imperative + benefit: 'Skip The Number Crunching—Figure Out Your Membership's Potential Profits FAST'"
+    ],
+    "problem_metaphors": [
+      "leaky bucket (retention issues)",
+      "promotional treadmill (launch fatigue)",
+      "borrowed platforms (social media dependency)",
+      "ocean of content (overwhelm)"
+    ],
+    "cta_formats": [
+      "[FREE DOWNLOAD]",
+      "[DOWNLOAD NOW]",
+      "[TRY CALCULATOR]",
+      "[Register for free here!]",
+      "[Watch Part 1 now :)]",
+      "Want to see for yourself? Try this!"
+    ],
+    "credibility_phrases": [
+      "the same strategies I've used",
+      "taught to tens of thousands of others",
+      "proven retention strategies",
+      "no fluff, just real strategies"
+    ]
+  }
+}
